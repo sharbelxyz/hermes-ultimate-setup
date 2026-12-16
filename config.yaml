@@ -1,0 +1,35 @@
+# Choose your main provider and model after installing; none is pinned here.
+# In Hermes, provider: auto with model: "" inherits the main model.
+auxiliary:
+  compression:
+    provider: auto
+    model: ""
+  vision:
+    provider: auto
+    model: ""
+  approval:
+    provider: auto
+    model: ""
+  title_generation:
+    provider: auto
+    model: ""
+  curator:
+    provider: auto
+    model: ""
+  background_review:
+    provider: auto
+    model: ""
+tools:
+  tool_search:
+    enabled: auto
+approvals:
+  mode: smart
+  deny:
+    - "rm -rf *"
+    - "git push --force*"
+checkpoints:
+  enabled: true
+memory:
+  write_approval: true
+kanban:
+  review_dispatch: false

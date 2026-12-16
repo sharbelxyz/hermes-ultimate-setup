@@ -1,0 +1,15 @@
+name: hermes-ultimate-setup
+version: 1.0.0
+description: "A clean, generic starter profile for the Ultimate Hermes Agent Setup."
+hermes_requires: ">=1.0.4"
+author: sharbelxyz
+license: MIT
+env_requires: []
+distribution_owned:
+  - distribution.yaml
+  - config.yaml
+  - SOUL.md
+  - USER.md
+  - README.md
+  - LICENSE
+  - cron/jobs.json

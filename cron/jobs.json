@@ -1,0 +1,13 @@
+{
+  "jobs": [
+    {
+      "id": "weekday-morning-brief",
+      "name": "Weekday Morning Brief",
+      "schedule": "0 8 * * 1-5",
+      "prompt": "Review only the priorities, deadlines and open tasks explicitly provided in this profile's own chats or configured sources. Do not invent source access, tasks or urgency. If sources are unavailable, report that limitation once a source has been configured; an unconfigured example has nothing to report. If nothing actionable or time-sensitive matters today, reply with exactly [SILENT] and nothing else. Otherwise give a brief of at most 5 bullets, with the most important next action first. Do not change files, create routines, send messages yourself or spend money or credits. This is a run of an existing routine, not a request to schedule another one.",
+      "deliver": "local",
+      "enabled": false,
+      "state": "paused"
+    }
+  ]
+}
