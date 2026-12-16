@@ -10,6 +10,8 @@
 !/cron/
 /cron/*
 !/cron/jobs.json
+!/assets/
+!/assets/**
 
 # Credentials and recovery copies, at any depth.
 .env

@@ -1,12 +1,30 @@
+<p align="center"><img src="assets/banner.png" alt="Ultimate Hermes Agent Setup. My whole Hermes setup. One command. Steal it." width="100%"></p>
+
 # Ultimate Hermes Agent Setup
+
+**My whole Hermes setup. One command. Steal it.**
+
+[![Hermes 1.0.4+](https://img.shields.io/badge/Hermes-1.0.4%2B-C90302?style=flat-square&labelColor=050404)](https://github.com/NousResearch/hermes-agent)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-C90302?style=flat-square&labelColor=050404)](LICENSE)
+[![One-command install](https://img.shields.io/badge/install-one%20command-C90302?style=flat-square&labelColor=050404)](#install)
 
 A clean starter profile for the video. Requires Hermes 1.0.4 or newer and Git. MIT licence. Author: sharbelxyz.
 
 ## Install
 
+**One command.** Paste it into your terminal:
+
 ```bash
 hermes profile install github.com/sharbelxyz/hermes-ultimate-setup --alias
 ```
+
+## Contents
+
+- [Install](#install)
+- [Start here](#start-here)
+- The 9 layers: [1 The Brain](#1-the-brain) · [2 The Personality](#2-the-personality) · [3 A Lean Toolset](#3-a-lean-toolset) · [4 Safety](#4-safety) · [5 Skills](#5-skills) · [6 Memory](#6-memory) · [7 The Bot Team](#7-the-bot-team) · [8 Routines](#8-routines) · [9 Your Phone](#9-your-phone)
+- [A few safety notes](#a-few-safety-notes)
+- [Updating](#updating)
 
 ## Start here
 
@@ -24,6 +42,8 @@ Start a chat:
 ```bash
 hermes -p hermes-ultimate-setup chat
 ```
+
+<p align="center"><img src="assets/layers.png" alt="The 9 layers, stacked: The Brain, The Personality, A Lean Toolset, Safety, Skills, Memory, The Bot Team, Routines, Your Phone" width="100%"></p>
 
 ## 1 The Brain
 
@@ -211,3 +231,7 @@ hermes profile update hermes-ultimate-setup
 ```
 
 Updating this profile replaces SOUL.md and USER.md with the published versions, so back up your own edits first. Your config.yaml is kept on normal updates.
+
+---
+
+Made by [Sharbel](https://www.youtube.com/@sharbelxyz). More Hermes setups on [YouTube](https://www.youtube.com/@sharbelxyz).
